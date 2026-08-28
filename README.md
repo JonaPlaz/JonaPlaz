@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/JonaPlaz/JonaPlaz/main/img/banner-terminal.svg" alt="Jonathan Plazanet — Développeur Agentique · Backend Symfony · Claude Code, Codex · jgplazanet@gmail.com · disponible"/>
+  <img src="https://raw.githubusercontent.com/JonaPlaz/JonaPlaz/main/img/banner-terminal.svg" alt="Jonathan Plazanet — Développeur Backend Symfony / PHP · Agentic coding · SDD, Claude Code, Codex · jgplazanet@gmail.com · disponible"/>
 </div>
 
 <br/>
@@ -10,7 +10,7 @@ Développeur Web depuis 2021, après une dizaine d'années comme contrôleur de 
 
 Prendre le temps de comprendre un problème en profondeur, garder une communication claire avec l'équipe, livrer une solution fiable et maintenable.
 
-Au quotidien : implémentation avec **Claude Code**, revue de code avec **Codex**.
+Au quotidien : développement SDD avec **Claude Code** et **Codex**.
 
 ### 🧰 Stack
 
@@ -18,9 +18,11 @@ Au quotidien : implémentation avec **Claude Code**, revue de code avec **Codex*
 
 ![PHP](https://img.shields.io/badge/PHP_8-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white)
+![Doctrine](https://img.shields.io/badge/Doctrine-FC6A31?style=flat-square&logo=doctrine&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-*Méthodo : SDD - DDD · Architecture hexagonale · Agile Scrum*
+*Méthodo : DDD · Architecture hexagonale · TDD · Clean Code · SDD*
 
 **Outillage agentique**
 
