@@ -6,9 +6,9 @@
 
 ### 👋 Qui je suis
 
-**Développeur Backend PHP / Symfony confirmé · DDD, architecture hexagonale · Agentic coding / Product building (harness Claude Code, Codex, SDD)**
+**Développeur Backend PHP / Symfony confirmé · DDD, architecture hexagonale · Agentic coding / AI product building (harness Claude Code, Codex, SDD)**
 
-Développeur web depuis 2022 (ESN, start-up, freelance), développeur agentique depuis 2026, aujourd'hui tourné vers le product building : concevoir et livrer un produit de bout en bout avec des agents.
+Développeur web depuis 2022 (ESN, start-up, freelance), développeur agentique depuis 2026, aujourd'hui tourné vers l'AI product building : concevoir et livrer un produit de bout en bout avec des agents.
 
 Claude Code et Codex (Spec-Driven Development et harness) font partie de mon quotidien. Chaque projet hérite de mon harness commun et y ajoute le sien, avec ses propres skills, agents et rules.
 
