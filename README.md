@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/JonaPlaz/JonaPlaz/main/img/banner-terminal.svg" alt="Jonathan Plazanet — Développeur Backend Symfony / PHP · Agentic coding · SDD, Claude Code, Codex · jgplazanet@gmail.com · disponible"/>
+  <img src="https://raw.githubusercontent.com/JonaPlaz/JonaPlaz/main/img/banner.png" alt="Réseau de points lumineux reliés par des lignes fines, sur fond noir"/>
 </div>
 
 <br/>
